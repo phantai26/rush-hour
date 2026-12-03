@@ -1,0 +1,5 @@
+# Example command file. In the game type:  run moves.txt
+# Every line is executed as if you had typed it; lines starting with # are comments.
+moves
+F D 1
+E U 1

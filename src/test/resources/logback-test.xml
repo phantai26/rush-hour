@@ -1,0 +1,4 @@
+<configuration>
+    <!-- The tests provoke errors on purpose; their logs would only clutter the build output. -->
+    <root level="OFF"/>
+</configuration>

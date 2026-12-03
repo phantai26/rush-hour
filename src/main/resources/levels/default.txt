@@ -1,0 +1,8 @@
+# Built-in 6 x 12 level (used when there is no valid level file)
+# A = your car (exit: right edge), B = computer's car (exit: left edge)
+..C....D....
+..C....D..E.
+AA.F......E.
+...F..G...BB
+HHH...G..II.
+......G.....
