@@ -39,6 +39,11 @@ One line per row, `.` is an empty cell, a letter is a vehicle (length >= 2, stra
 `A` and `B` are the hero cars and must be horizontal. Lines starting with `#` are comments;
 optional `player=...` and `round=...` lines hold the rest of a saved game state.
 The built-in level is in `src/main/resources/levels/default.txt`.
+The board size comes from the file, so any N x M board works; try `level-5x8.txt` or `level-7x10.txt`:
+
+```
+java -jar target/rush-hour-1.0.0-jar-with-dependencies.jar level-7x10.txt
+```
 
 ```
 ..C....D....
