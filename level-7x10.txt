@@ -1,0 +1,9 @@
+# 7 x 10 example level (7 rows, 10 columns)
+# A = your car (exit: right edge), B = computer's car (exit: left edge)
+..C.....D.
+..C..E..D.
+AAC..E..D.
+.....E.GG.
+...F......
+...F..H.BB
+IIII..H...
